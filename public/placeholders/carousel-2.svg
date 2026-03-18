@@ -1,0 +1,11 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#FFF2E5"/>
+  <rect x="120" y="120" width="960" height="660" rx="40" fill="#FFFFFF"/>
+  <rect x="200" y="220" width="800" height="80" rx="16" fill="#E7F4FF"/>
+  <rect x="200" y="340" width="360" height="300" rx="28" fill="#FFE5EE"/>
+  <rect x="600" y="340" width="400" height="56" rx="14" fill="#DCF4E9"/>
+  <rect x="600" y="430" width="340" height="34" rx="12" fill="#E7F4FF"/>
+  <rect x="600" y="488" width="280" height="34" rx="12" fill="#FCE8C7"/>
+  <rect x="600" y="556" width="230" height="52" rx="26" fill="#1F2937"/>
+  <text x="200" y="820" fill="#64748B" font-size="42" font-family="Arial, sans-serif">Slide 2 - Mensaje central</text>
+</svg>

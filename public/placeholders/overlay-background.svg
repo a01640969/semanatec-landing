@@ -1,0 +1,7 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#B9D8F7"/>
+  <path d="M0 760C300 650 420 900 700 780C940 676 1170 890 1410 790C1630 700 1770 780 1920 700V1080H0V760Z" fill="#E2EEF9"/>
+  <path d="M0 850C200 760 360 980 590 860C790 760 980 970 1210 860C1430 756 1630 950 1920 850V1080H0V850Z" fill="#FBE7EF"/>
+  <rect x="1050" y="220" width="680" height="420" rx="40" fill="#FFFFFF" fill-opacity="0.25"/>
+  <text x="1080" y="450" fill="#FFFFFF" font-size="52" font-family="Arial, sans-serif">Espacio para imagen final</text>
+</svg>

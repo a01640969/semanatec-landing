@@ -2,25 +2,32 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #1f2937;
+  --panel: #ffffff;
+  --pastel-rose: #fde7ef;
+  --pastel-blue: #e8f4ff;
+  --pastel-mint: #eaf9f3;
+  --pastel-peach: #fff2e2;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-panel: var(--panel);
+  --color-pastel-rose: var(--pastel-rose);
+  --color-pastel-blue: var(--pastel-blue);
+  --color-pastel-mint: var(--pastel-mint);
+  --color-pastel-peach: var(--pastel-peach);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.surface-card {
+  border: 1px solid #f8d9e3;
+  background-color: var(--panel);
+  box-shadow: 0 15px 35px -24px rgba(205, 126, 156, 0.55);
 }

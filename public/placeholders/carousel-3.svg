@@ -1,0 +1,11 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#E9F9F1"/>
+  <path d="M0 130C160 220 300 40 520 130C740 220 940 50 1200 130V0H0V130Z" fill="#EAF4FF"/>
+  <rect x="110" y="240" width="980" height="560" rx="40" fill="#FFFFFF"/>
+  <rect x="190" y="320" width="400" height="390" rx="28" fill="#FCE7EF"/>
+  <rect x="630" y="340" width="380" height="56" rx="14" fill="#E5F3FF"/>
+  <rect x="630" y="430" width="340" height="34" rx="12" fill="#E1F6EC"/>
+  <rect x="630" y="488" width="300" height="34" rx="12" fill="#FDECCF"/>
+  <rect x="630" y="570" width="260" height="52" rx="26" fill="#1F2937"/>
+  <text x="190" y="842" fill="#64748B" font-size="42" font-family="Arial, sans-serif">Slide 3 - Espacio para testimonios</text>
+</svg>
